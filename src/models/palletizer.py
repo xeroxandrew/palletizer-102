@@ -90,7 +90,7 @@ class Palletizer(Generic, EasyResource):  # noqa: F405  (Generic comes from the 
 
     # ---------------------------------------------------------------- contract
     # validate_config declares what this service needs; new receives it.
-
+    @classmethod
     async def autopack(self, max_boxes_to_pack=None):
         """The loop: place while there is room, swap a full tray, stop at
         max_boxes_to_pack."""
